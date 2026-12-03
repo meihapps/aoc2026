@@ -1,6 +1,3 @@
-from functools import reduce
-
-
 value_mapping = {char: i for i, char in enumerate("roygbv")}
 value_rank: dict[int, int] = {num: i for i, num in enumerate([0, 5, 4, 3, 2, 1])}
 
